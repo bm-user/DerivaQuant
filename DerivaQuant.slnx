@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="DerivaQuantCore/DerivaQuantCore.vcxproj" Id="8771fbc0-b3fe-4b85-bbc2-9a62b3da4030" />
+  <Project Path="DerivaQuantBenchmark/DerivaQuantBenchmark.vcxproj" Id="a1b2c3d4-e5f6-7890-abcd-ef1234567890" />
+  <Project Path="DerivaQuantTests/DerivaQuantTests.vcxproj" Id="b2c3d4e5-f6a7-8901-bcde-f23456789012" />
+</Solution>
